@@ -26,4 +26,12 @@ public class DasboardScreen {
     public static final Target BOTON_TRANSFERIR =
             Target.the("acceso rápido transferir")
                     .located(By.id(PAQUETE + "btn_transferir"));
+
+    public static final Target BOTON_MOVIMIENTOS =
+            Target.the("acceso rápido movimientos")
+                    .located(By.id(PAQUETE + "btn_movimientos"));
+
+    public static final Target BOTON_PERFIL =
+            Target.the("opción Perfil del menú lateral")
+                    .located(By.id(PAQUETE + "btn_nav_perfil"));
 }
